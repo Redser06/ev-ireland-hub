@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ecobat",
+    "name": "Ecobat Solutions",
+    "location": "Dublin, Ireland",
+    "description": "Europe's largest battery recycling group with Irish operations. Processes end-of-life EV batteries for material recovery and second-life applications.",
+    "website": "https://ecobat.com",
+    "services": ["Battery Recycling", "Material Recovery", "Logistics"]
+  },
+  {
+    "id": "redwood",
+    "name": "Redwood Materials",
+    "location": "Nevada, USA (EU expansion)",
+    "description": "Founded by former Tesla CTO JB Straubel. Recycles EV batteries and manufactures battery materials for new cells. Expanding into Europe.",
+    "website": "https://redwoodmaterials.com",
+    "services": ["Battery Recycling", "Cathode Production", "Anode Production"]
+  },
+  {
+    "id": "northvolt",
+    "name": "Northvolt",
+    "location": "Sweden / Germany",
+    "description": "European battery manufacturer with built-in recycling (Revolt program). Aim to use 50% recycled materials in new batteries by 2030.",
+    "website": "https://northvolt.com",
+    "services": ["Battery Manufacturing", "Recycling", "Second-life Storage"]
+  },
+  {
+    "id": " Connected-energy",
+    "name": "Connected Energy",
+    "location": "UK / EU",
+    "description": "Second-life battery energy storage systems using retired EV packs. Deployed at renewable energy sites and industrial facilities across Europe.",
+    "website": "https://connected-energy.co.uk",
+    "services": ["Second-life Storage", "Grid Storage", "Renewable Integration"]
+  },
+  {
+    "id": "beeplanet",
+    "name": "BeePlanet",
+    "location": "Spain / EU",
+    "description": "Iberian company repurposing EV batteries into home and industrial energy storage systems. 10+ MWh of second-life storage deployed.",
+    "website": "https://beeplanet.es",
+    "services": ["Second-life Storage", "Home Batteries", "Industrial Storage"]
+  },
+  {
+    "id": " Renault",
+    "name": "Renault Group / Re-Factory",
+    "location": "France",
+    "description": "Renault's Re-Factory in Flins is Europe's first circular economy factory dedicated to extending vehicle and battery life, including EV refurbishment.",
+    "website": "https://www.renaultgroup.com",
+    "services": ["Vehicle Refurbishment", "Battery Repurposing", "Parts Recovery"]
+  },
+  {
+    "id": "fortum",
+    "name": "Fortum Battery Recycling",
+    "location": "Finland / Norway",
+    "description": "Nordic energy company with advanced battery recycling facilities. Claims recovery rates over 95% for valuable metals.",
+    "website": "https://fortum.com",
+    "services": ["Battery Recycling", "Hydrometallurgical Recovery", "Consulting"]
+  },
+  {
+    "id": "u-micore",
+    "name": "Umicore",
+    "location": "Belgium / Global",
+    "description": "Materials technology company with extensive battery recycling operations. Partners with major automakers for closed-loop battery recycling.",
+    "website": "https://umicore.com",
+    "services": ["Battery Recycling", "Cathode Materials", "Precious Metals"]
+  }
+]

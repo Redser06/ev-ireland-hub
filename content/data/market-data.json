@@ -1,0 +1,25 @@
+{
+  "monthly": [
+    { "month": "2024-01", "totalEVs": 2845, "totalPHEVs": 890, "cumulativeYTD": 2845, "topModels": [{ "model": "Tesla Model Y", "registrations": 520 }, { "model": "VW ID.4", "registrations": 310 }, { "model": "Hyundai Ioniq 5", "registrations": 245 }] },
+    { "month": "2024-02", "totalEVs": 2150, "totalPHEVs": 720, "cumulativeYTD": 4995, "topModels": [{ "model": "Tesla Model Y", "registrations": 380 }, { "model": "VW ID.4", "registrations": 260 }, { "model": "Kia EV6", "registrations": 190 }] },
+    { "month": "2024-03", "totalEVs": 3100, "totalPHEVs": 950, "cumulativeYTD": 8095, "topModels": [{ "model": "Tesla Model Y", "registrations": 480 }, { "model": "VW ID.3", "registrations": 290 }, { "model": "Hyundai Kona Electric", "registrations": 220 }] },
+    { "month": "2024-04", "totalEVs": 2980, "totalPHEVs": 880, "cumulativeYTD": 11075, "topModels": [{ "model": "Tesla Model Y", "registrations": 420 }, { "model": "BMW i4", "registrations": 280 }, { "model": "VW ID.4", "registrations": 250 }] },
+    { "month": "2024-05", "totalEVs": 3250, "totalPHEVs": 1020, "cumulativeYTD": 14325, "topModels": [{ "model": "Tesla Model Y", "registrations": 510 }, { "model": "Tesla Model 3", "registrations": 340 }, { "model": "Skoda Enyaq", "registrations": 260 }] },
+    { "month": "2024-06", "totalEVs": 3400, "totalPHEVs": 1100, "cumulativeYTD": 17725, "topModels": [{ "model": "Tesla Model Y", "registrations": 550 }, { "model": "MG MG4", "registrations": 380 }, { "model": "Hyundai Ioniq 5", "registrations": 290 }] },
+    { "month": "2024-07", "totalEVs": 3150, "totalPHEVs": 950, "cumulativeYTD": 20875, "topModels": [{ "model": "Tesla Model Y", "registrations": 460 }, { "model": "VW ID.4", "registrations": 300 }, { "model": "Kia EV6", "registrations": 240 }] },
+    { "month": "2024-08", "totalEVs": 2800, "totalPHEVs": 820, "cumulativeYTD": 23675, "topModels": [{ "model": "Tesla Model Y", "registrations": 390 }, { "model": "BYD Dolphin", "registrations": 310 }, { "model": "VW ID.3", "registrations": 230 }] },
+    { "month": "2024-09", "totalEVs": 3600, "totalPHEVs": 1150, "cumulativeYTD": 27275, "topModels": [{ "model": "Tesla Model Y", "registrations": 580 }, { "model": "Tesla Model 3", "registrations": 410 }, { "model": "MG MG4", "registrations": 320 }] },
+    { "month": "2024-10", "totalEVs": 3850, "totalPHEVs": 1200, "cumulativeYTD": 31125, "topModels": [{ "model": "Tesla Model Y", "registrations": 620 }, { "model": "VW ID.4", "registrations": 350 }, { "model": "Hyundai Ioniq 5", "registrations": 310 }] },
+    { "month": "2024-11", "totalEVs": 4100, "totalPHEVs": 1350, "cumulativeYTD": 35225, "topModels": [{ "model": "Tesla Model Y", "registrations": 680 }, { "model": "Tesla Model 3", "registrations": 450 }, { "model": "BMW i4", "registrations": 340 }] },
+    { "month": "2024-12", "totalEVs": 5200, "totalPHEVs": 1800, "cumulativeYTD": 40425, "topModels": [{ "model": "Tesla Model Y", "registrations": 850 }, { "model": "VW ID.4", "registrations": 520 }, { "model": "MG MG4", "registrations": 410 }] },
+    { "month": "2025-01", "totalEVs": 3100, "totalPHEVs": 950, "cumulativeYTD": 3100, "topModels": [{ "model": "Tesla Model Y", "registrations": 480 }, { "model": "BYD Dolphin", "registrations": 340 }, { "model": "VW ID.4", "registrations": 280 }] },
+    { "month": "2025-02", "totalEVs": 2900, "totalPHEVs": 880, "cumulativeYTD": 6000, "topModels": [{ "model": "Tesla Model Y", "registrations": 420 }, { "model": "Hyundai Kona Electric", "registrations": 290 }, { "model": "Kia EV6", "registrations": 240 }] },
+    { "month": "2025-03", "totalEVs": 3500, "totalPHEVs": 1100, "cumulativeYTD": 9500, "topModels": [{ "model": "Tesla Model Y", "registrations": 530 }, { "model": "Tesla Model 3", "registrations": 380 }, { "model": "MG MG4", "registrations": 310 }] },
+    { "month": "2025-04", "totalEVs": 3700, "totalPHEVs": 1150, "cumulativeYTD": 13200, "topModels": [{ "model": "Tesla Model Y", "registrations": 560 }, { "model": "BMW i4", "registrations": 340 }, { "model": "VW ID.4", "registrations": 300 }] },
+    { "month": "2025-05", "totalEVs": 3900, "totalPHEVs": 1250, "cumulativeYTD": 17100, "topModels": [{ "model": "Tesla Model Y", "registrations": 590 }, { "model": "Skoda Enyaq", "registrations": 360 }, { "model": "Hyundai Ioniq 5", "registrations": 320 }] }
+  ],
+  "ytdTotal": 17100,
+  "ytdPHEV": 1250,
+  "marketShareEV": 19.2,
+  "growthYoY": 34.5
+}
